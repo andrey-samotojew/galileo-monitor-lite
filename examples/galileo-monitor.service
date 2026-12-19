@@ -1,0 +1,9 @@
+[Unit]
+Description=GALILEO Monitor Lite dashboard (read-only, 127.0.0.1)
+
+[Service]
+ExecStart=/usr/bin/python3 %h/galileo-monitor-lite/galileo_monitor.py
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

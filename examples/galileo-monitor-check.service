@@ -1,0 +1,6 @@
+[Unit]
+Description=GALILEO Monitor Lite alert check
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/galileo-monitor-lite/galileo_monitor.py --check
