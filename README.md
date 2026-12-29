@@ -79,6 +79,18 @@ die keine Daten an Dritte geben — nur mit schriftlicher Erlaubnis des
 Kunden, defensiv, zum Schließen von Lücken. Dieses Tool ist ein Baustein
 davon und läuft produktiv auf meinem eigenen Server.
 
+## Mehr dazu
+
+Dieses Tool läuft auf meinem eigenen Server und ist Teil meiner Arbeit an
+externem Sicherheitsmonitoring für kleine Firmen: Was wurde gefunden, wie
+wichtig ist es, was ist der nächste Schritt — verständlich eingeordnet als
+Informational, Warning oder Critical, ohne SOC- oder Schutzversprechen.
+
+- Website: https://galileo-sicherheit.de/?utm_source=github&utm_medium=readme&utm_campaign=monitor-lite
+- Musterbericht (Beispiel eines Sicherheitsberichts): https://galileo-sicherheit.de/musterbericht.html?utm_source=github&utm_medium=readme&utm_campaign=musterbericht
+
+Kontakt nur schriftlich über die Website.
+
 ---
 
 *English summary: a single-file, stdlib-only, read-only monitor for a
